@@ -1,0 +1,66 @@
+{
+  "nombre": "Caral",
+  "zonas": [
+    {
+      "id": "zona1",
+      "nombre": "1TemploAnfiteatro",
+      "ruta": "1TemploAnfiteatro/",
+      "imagenes": [
+        "Anfiteatro-1.jpg",
+        "Anfiteatro-2.jpg",
+        "Anfiteatro-3.jpg",
+        "Anfiteatro-4.jpg",
+        "Anfiteatro-5.jpg"
+     
+
+      
+      ]
+    },
+    {
+      "id": "zona2",
+      "nombre": "2-3HuancaYGaleria",
+      "ruta": "2-3HuancaYGaleria/",
+      "imagenes": [
+        "Huanca-1.jpg",
+        "Huanca-2.jpg",
+        "Galeria-1.jpg",
+        "Galeria-1.jpg"
+      ]
+    },
+    {
+      "id": "zona3",
+      "nombre": "4PiramideMenor",
+      "ruta": "4PiramideMenor/",
+      "imagenes": [
+        "PMenor-1.jpg",
+        "PMenor-2.jpg",
+        "PMenor-3.jpg",
+        "PMenor-4.jpg",
+        "PMenor-5.jpg"
+      ]
+    },
+    {
+      "id": "zona4",
+      "nombre": "5Mirador",
+      "ruta": "5Mirador/",
+      "imagenes": [
+        "Mirador-1.jpg",
+        "Mirador-2.jpg",
+        "Mirador-3.jpg"
+      ]
+    },
+    {
+      "id": "zona5",
+      "nombre": "6PiramideMayor",
+      "ruta": "6PiramideMayor/",
+      "imagenes": [
+        "PMayor-1.jpg",
+        "PMayor-2.jpg",
+        "PMayor-3.jpg",
+        "PMayor-4.jpg",
+        "PMayor-5.jpg",
+        "PMayor-6.jpg"
+      ]
+    }
+  ]
+}
